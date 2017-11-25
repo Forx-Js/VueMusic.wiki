@@ -27,7 +27,7 @@ QQ音乐 播放器 谢谢
 歌手列表
 
 https://c.y.qq.com/v8/fcg-bin/v8.fcg
-`｛
+`{
 channel:singer
 page:list
 key:all_all_all
@@ -43,7 +43,7 @@ outCharset:utf-8
 notice:0
 platform:yqq
 needNewCode:0
-｝`
+}`
 ***
 歌手音乐  
 https://c.y.qq.com/v8/fcg-bin/fcg_v8_singer_track_cp.fcg
