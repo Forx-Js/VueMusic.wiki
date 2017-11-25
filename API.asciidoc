@@ -25,7 +25,7 @@ QQ音乐 播放器 谢谢
 }`
 ***
 歌手列表
-
+wf
 https://c.y.qq.com/v8/fcg-bin/v8.fcg
 `{
 channel:singer
